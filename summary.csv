@@ -1,0 +1,6 @@
+,QWK,QWK,MAE,MAE,macro_F1,macro_F1
+,mean,std,mean,std,mean,std
+model,,,,,,
+Length only,0.685,0.0155,0.5884,0.0114,0.3537,0.0017
+TF-IDF + Ridge,0.8018,0.0029,0.4881,0.0048,0.5349,0.0078
+TF-IDF + Ridge + Score Alignment,0.7657,0.0219,0.5126,0.0146,0.4425,0.0457

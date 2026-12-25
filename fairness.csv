@@ -1,0 +1,16 @@
+model,attribute,OSA,OSD,CSD
+Length only,economically_disadvantaged,0.0007,0.0452,0.0006
+Length only,ell_status,0.0025,0.0261,0.0021
+Length only,gender,0.0002,0.0027,0.0007
+Length only,race_ethnicity,0.0006,0.0167,0.0011
+Length only,student_disability_status,0.0021,0.0161,0.0003
+TF-IDF + Ridge,economically_disadvantaged,0.0004,0.0075,0.0069
+TF-IDF + Ridge,ell_status,0.001,0.0063,0.0006
+TF-IDF + Ridge,gender,0.0001,0.0007,0.0019
+TF-IDF + Ridge,race_ethnicity,0.0021,0.0042,0.0039
+TF-IDF + Ridge,student_disability_status,0.0003,0.0025,0.0022
+TF-IDF + Ridge + Score Alignment,economically_disadvantaged,0.0023,0.0192,0.0052
+TF-IDF + Ridge + Score Alignment,ell_status,0.001,0.0111,0.0005
+TF-IDF + Ridge + Score Alignment,gender,0.0001,0.0023,0.0014
+TF-IDF + Ridge + Score Alignment,race_ethnicity,0.003,0.0086,0.0028
+TF-IDF + Ridge + Score Alignment,student_disability_status,0.0008,0.0059,0.0016

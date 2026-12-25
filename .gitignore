@@ -1,0 +1,5 @@
+data/*.csv*
+*.npy
+*_preds.csv
+__pycache__/
+.venv/
