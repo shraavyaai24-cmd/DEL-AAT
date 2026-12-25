@@ -32,3 +32,4 @@ The data is not included in this project. Check its licence before sharing it.
 New Web Service, connect the GitHub repo, then:
 - Build command: `pip install -r requirements.txt`
 - Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
+https://drive.google.com/file/d/1otetCCdA3v8M3_b6S3A5O0H4dTUEHafI/view?usp=sharing
